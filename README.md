@@ -1,7 +1,9 @@
 Descent (1994) Android
 =====================
 
-This is a source port of the original DOS game “Descent” for Android. You will need the game files from a licensed copy in order to play it.
+UPDATE: Feature lock. Project is being superseded soon and no new features will be added, critical bug fixes only. Stayed tuned for link to new project. 
+
+This is a source port of the original DOS game “Descent” for Android. You will need the game files from a licensed copy in order to play it. 
 
 Game Files
 -------
